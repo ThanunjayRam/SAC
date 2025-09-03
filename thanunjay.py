@@ -1,47 +1,12 @@
-Python 3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)] on win32
-Type "help", "copyright", "credits" or "license()" for more information.
->>> print("apple")
-apple
->>> a=2
->>> a="apple"
->>> type(a)
-<class 'str'>
->>> a=2
->>> type(a)
-<class 'int'>
->>> b=2.0
->>> type(b)
-<class 'float'>
->>> c="apple"
->>> type(c)
-<class 'str'>
->>> d="a"
->>> type(d)
-<class 'str'>
->>> e=2a
-SyntaxError: invalid decimal literal
->>> e=s
-Traceback (most recent call last):
-  File "<pyshell#13>", line 1, in <module>
-    e=s
-NameError: name 's' is not defined
->>> e="s"
->>> type(e)
-<class 'str'>
-k='thanunjay'
-type(k)
-<class 'str'>
-a=2
-b=3
-a+b
-5
-a-b
--1
-a*b
-6
-a/b
-0.6666666666666666
-a%b
-2
-a%2
-0
+cent=float(input('enter te temperarture in degree centigrade:'))
+#why do we multiply by 9/5?
+#on celisius scale: 0 c = freezing, 100 c= boiling- different
+#on farenheit scale: 32 f = freezing,212 f= boiling- diffe
+#so, 100 c change=180f change
+#THEREFOR , 1c= 180/100=9/5f
+#
+#Then we add 32 because 0 c corresponds to 32 f (offset adj
+#apply the conversation FORMULA
+#FORMULA: F=(C*9/5)+32
+fahrenheit=9/5*cent+32
+print(f'the converted temperature is {fahrenheit;.2f}')
